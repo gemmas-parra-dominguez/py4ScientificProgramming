@@ -18,5 +18,5 @@ for idx in range(1, num_points):
 
 plt.plot(sx,sy,'k.',markersize=1)
 plt.title('Sierpinski triangle')
+plt.axis('off')
 plt.show()
-print(sx[1:100])
